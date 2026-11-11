@@ -1,7 +1,7 @@
 
 const portfolioRoot=document.getElementById('ms-review');
-const routeNames={home:'',therapy:'therapycloud',hire:'hiremymom',haven:'haven',monu:'monucore',resume:'resume'};
-const pageTitles={home:'Melissa Snow | Product, Program & Growth Leader',therapy:'TherapyCloud Case Study | Melissa Snow',hire:'HireMyMom Case Study | Melissa Snow',haven:'Haven Pet Insurance Case Study | Melissa Snow',monu:'MonuCore Case Study | Melissa Snow',resume:'Resume | Melissa Snow'};
+const routeNames={home:'',kellogg:'kellogg',therapy:'therapycloud',hire:'hiremymom',haven:'haven',monu:'monucore',resume:'resume'};
+const pageTitles={home:'Melissa Snow | Product Strategy, SaaS Growth & AI-Enabled Execution',kellogg:'Kellogg Case Study | Melissa Snow',therapy:'TherapyCloud Case Study | Melissa Snow',hire:'HireMyMom Case Study | Melissa Snow',haven:'Haven Pet Insurance Case Study | Melissa Snow',monu:'MonuCore Case Study | Melissa Snow',resume:'Resume | Melissa Snow'};
 function openPortfolioPage(name,updateHistory=true){
  if(!Object.hasOwn(routeNames,name))name='home';
  portfolioRoot.querySelectorAll('[data-view]').forEach(page=>{page.hidden=page.dataset.view!==name;});
@@ -15,7 +15,7 @@ function currentRoute(){const hash=location.hash.slice(1);return Object.keys(rou
 window.addEventListener('popstate',()=>openPortfolioPage(currentRoute(),false));
 window.addEventListener('hashchange',()=>openPortfolioPage(currentRoute(),false));
 portfolioRoot.querySelectorAll('[data-page]').forEach(button=>button.addEventListener('click',()=>openPortfolioPage(button.dataset.page)));
-portfolioRoot.querySelectorAll('[data-home-anchor]').forEach(button=>button.addEventListener('click',()=>{openPortfolioPage('home');document.getElementById(button.dataset.homeAnchor==='enterprise'?'ms-enterprise':'ms-work').scrollIntoView({block:'start'});}));
+portfolioRoot.querySelectorAll('[data-home-anchor]').forEach(button=>button.addEventListener('click',()=>{openPortfolioPage('home');document.getElementById('ms-'+button.dataset.homeAnchor).scrollIntoView({block:'start'});}));
 portfolioRoot.querySelectorAll('[data-gallery]').forEach(group=>group.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{const source=document.getElementById('image-'+button.dataset.image).content;const figure=portfolioRoot.querySelector('[data-gallery-figure="'+group.dataset.gallery+'"]');figure.querySelector('img').src=source.querySelector('img').src;figure.querySelector('img').alt=source.querySelector('img').alt;figure.querySelector('figcaption').textContent=source.querySelector('span').textContent;group.querySelectorAll('button').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));})));
 portfolioRoot.querySelectorAll('.enlarge').forEach(button=>{button.setAttribute('aria-expanded','false');button.addEventListener('click',()=>{const expanded=button.previousElementSibling.classList.toggle('expanded');button.setAttribute('aria-expanded',String(expanded));button.textContent=expanded?'Reduce image':'Enlarge image';});});
 
@@ -33,8 +33,14 @@ const portfolioAssets={
   "asset9": "./assets/images/therapycloud-profile-before.jpg",
   "asset10": "./assets/images/therapycloud-product-details.jpg",
   "asset11": "./assets/images/therapycloud-sales-dashboard.jpg",
+  "asset12": "./assets/images/therapycloud-connected-profile.jpg",
   "monu-launch": "./assets/images/monucore-launch.jpg",
-  "monu-workflow": "./assets/images/monucore-workflow.jpg"
+  "monu-workflow": "./assets/images/monucore-workflow.jpg",
+  "kellogg-dashboard": "./assets/images/kellogg-dashboard.jpg",
+  "kellogg-monthly-training": "./assets/images/kellogg-monthly-training.jpg",
+  "kellogg-safety-audio": "./assets/images/kellogg-safety-audio.jpg",
+  "kellogg-observation-feed": "./assets/images/kellogg-observation-feed.jpg",
+  "kellogg-incident-report": "./assets/images/kellogg-incident-report.jpg"
 };
 
 const assetsRoot=document.getElementById('ms-review');

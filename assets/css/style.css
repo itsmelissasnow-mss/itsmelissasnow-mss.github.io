@@ -21,7 +21,7 @@ html{scroll-behavior:smooth}body{margin:0;background:#fff}button,a{touch-action:
 #ms-review .project-row>div:last-child{max-width:680px}
 #ms-review .contact .resume-actions a{font-size:14px}
 @media(max-width:650px){#ms-review .mast{flex-wrap:wrap;row-gap:12px}#ms-review .nav{gap:16px}#ms-review .nav button,#ms-review .nav a{font-size:13px}#ms-review .hero-copy>p.professional-title{font-size:16px}#ms-review .portrait .tag{font-size:12px;left:13px;padding:8px 10px}#ms-review .columns{gap:20px}}
-#ms-review .hmm-gallery{padding-top:0}#ms-review .hmm-stage{background:#f4f7fa;padding:12px;display:flex;justify-content:center}#ms-review .hmm-window{width:100%;max-width:430px;aspect-ratio:676 / 626;overflow:hidden;position:relative}#ms-review .hmm-window img{width:100%;height:auto;max-height:none;object-fit:initial;border:0;display:block}#ms-review .hmm-window .company-mask{position:absolute;background:#fff;top:44%;left:66%;width:33%;height:30%;display:none}#ms-review .hmm-window.is-growth .company-mask{display:block}#ms-review .hmm-enlarge{padding:10px 14px;border:1px solid #bfd5e2;border-radius:4px;background:#eaf4fa;color:#222;font-size:14px;font-weight:600}#ms-review .hmm-evidence-note{font-size:13px;color:#555;line-height:1.7;margin-top:14px}#ms-review .hmm-stage.is-expanded .hmm-window{max-width:100%}
+#ms-review .hmm-gallery{padding-top:0}#ms-review .hmm-stage{background:#f4f7fa;padding:12px;display:flex;justify-content:center}#ms-review .hmm-window{width:100%;max-width:430px;aspect-ratio:676 / 626;overflow:hidden;position:relative}#ms-review .hmm-window img{width:100%;height:auto;max-height:none;object-fit:initial;border:0;display:block}#ms-review .hmm-window .company-mask{position:absolute;background:#fff;top:44%;left:66%;width:33%;height:30%;display:none}#ms-review .hmm-window.is-growth .company-mask{display:none}#ms-review .hmm-enlarge{padding:10px 14px;border:1px solid #bfd5e2;border-radius:4px;background:#eaf4fa;color:#222;font-size:14px;font-weight:600}#ms-review .hmm-evidence-note{font-size:13px;color:#555;line-height:1.7;margin-top:14px}#ms-review .hmm-stage.is-expanded .hmm-window{max-width:100%}
 
 #ms-review [data-view="hire"] .hmm-ai-heading{font-family:Montserrat,sans-serif;font-size:18px;font-weight:700;line-height:1.4;letter-spacing:0;margin:22px 0 12px}
 #ms-review [data-view="hire"] .hmm-ai-workflows p{font-size:16px;line-height:1.8}
@@ -32,3 +32,59 @@ html{scroll-behavior:smooth}body{margin:0;background:#fff}button,a{touch-action:
 
 #ms-review h1[tabindex="-1"]:focus{outline:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ---- Version 2: director-level positioning ---- */
+#ms-review .section{padding:56px 6%}
+#ms-review .hero{padding:40px 6% 56px}
+#ms-review .hero-copy>p.hero-lead{font-size:19px;font-weight:600;line-height:1.5;max-width:440px;margin-bottom:12px}
+#ms-review .hero-copy>p:not(.eyebrow){max-width:440px}
+#ms-review .clients{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:18px 6%;border-top:1px solid #e3e8ec;font-size:14px;font-weight:700;color:#3a3a3a}
+#ms-review .clients-label{width:100%;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue);margin-right:6px}
+#ms-review .results{padding:34px 6%}
+#ms-review .results-4{grid-template-columns:repeat(4,1fr)}
+#ms-review .results button:hover small,#ms-review .results button:focus-visible small{text-decoration:underline}
+#ms-review h2 .blue{color:var(--blue)}
+#ms-review .bring h2{max-width:880px}
+#ms-review .bring-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:34px}
+#ms-review .bring-grid>div{border-top:4px solid var(--green);padding-top:18px}
+#ms-review .bring-grid>div:nth-child(2){border-color:var(--blue)}
+#ms-review .bring-grid>div:nth-child(3){border-color:var(--orange)}
+#ms-review .bring-grid>div:nth-child(4){border-color:#222}
+#ms-review .bring-num{display:block;font-size:13px;font-weight:700;color:#777;margin-bottom:6px}
+#ms-review .bring-grid h3{font-size:18px;line-height:1.35}
+#ms-review .bring-grid p{font-size:15px}
+#ms-review .team-line{font-size:14px;color:#444;border-left:3px solid var(--green);padding-left:12px}
+#ms-review .ai-intro{max-width:960px;font-size:17px;text-wrap:pretty}@media(max-width:1100px){#ms-review .ai-break{display:none}}
+#ms-review .ai-steps{list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:0;margin:30px 0 36px}
+#ms-review .ai-steps li{counter-increment:step;background:white;border:1px solid #c6dae6;border-radius:6px;padding:18px 18px 16px;position:relative}
+#ms-review .ai-steps li:before{content:counter(step);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--orange);color:white;font-weight:800;font-size:14px;margin-bottom:10px}
+#ms-review .ai-steps b{display:block;font-size:16px;line-height:1.35;margin-bottom:6px}
+#ms-review .ai-steps span{display:block;font-size:14px;line-height:1.6;color:#444}
+#ms-review .ai-cards{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+#ms-review .ai-cards>div{background:white;border-radius:6px;padding:24px;border-left:5px solid var(--blue)}
+#ms-review .ai-cards strong{display:block;font-size:24px;font-weight:800;letter-spacing:-.6px;color:var(--blue);line-height:1.25;margin-bottom:6px}
+#ms-review .ai-cards h3{font-size:13px;text-transform:uppercase;letter-spacing:1.3px;color:#555;margin-bottom:10px}
+#ms-review .ai-cards p{font-size:15px;margin:0}
+#ms-review .who{margin-top:38px;padding-top:28px;border-top:1px solid #c6dae6}
+#ms-review .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+#ms-review .who-grid h3{font-size:17px}
+#ms-review .who-grid p{font-size:15px}
+#ms-review .check-list{list-style:none;padding:0;margin:6px 0 0}
+#ms-review .check-list li{position:relative;padding-left:26px;margin-bottom:8px;line-height:1.7}
+#ms-review .check-list li:before{content:'▸';position:absolute;left:4px;color:var(--orange);font-weight:700}
+#ms-review .growth-map{display:grid;grid-template-columns:1fr auto 2fr;gap:22px;align-items:center;margin:36px 0 8px;padding:28px;background:#eaf3e5;border-radius:6px}
+#ms-review .growth-map strong{display:block;font-size:16px;line-height:1.3}
+#ms-review .growth-map span,#ms-review .growth-map small{display:block;font-size:13px;line-height:1.5;color:#444}
+#ms-review .g-root{background:var(--green);color:white;padding:20px;border-radius:6px}
+#ms-review .g-root small,#ms-review .g-root span{color:#fff}
+#ms-review .g-root small{text-transform:uppercase;letter-spacing:1.3px;font-weight:600;margin-bottom:6px}
+#ms-review .g-root strong{font-size:20px}
+#ms-review .g-arrow{font-size:40px;color:var(--orange);font-weight:800}
+#ms-review .g-branches{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#ms-review .g-branches>div{background:white;padding:14px 16px;border-radius:6px;border-left:4px solid var(--green)}
+#ms-review .resume-meta{font-weight:700}
+#ms-review .resume-sub{font-weight:700;margin-top:18px}
+@media(max-width:900px){#ms-review .results-4,#ms-review .bring-grid,#ms-review .ai-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){#ms-review .section{padding:40px 6%}#ms-review .results-4,#ms-review .bring-grid,#ms-review .ai-steps,#ms-review .ai-cards,#ms-review .who-grid,#ms-review .g-branches{grid-template-columns:1fr}#ms-review .growth-map{grid-template-columns:1fr;padding:20px}#ms-review .g-arrow{transform:rotate(90deg);justify-self:center;line-height:1}#ms-review .clients{gap:8px 18px;font-size:13px}#ms-review .clients-label{width:100%}}
+
+#ms-review figure.tall-shot img{max-height:420px;object-fit:cover;object-position:top}#ms-review figure.tall-shot.expanded img{max-height:none;object-fit:contain}
