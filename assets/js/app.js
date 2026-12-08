@@ -1,7 +1,7 @@
 
 const portfolioRoot=document.getElementById('ms-review');
-const routeNames={home:'',kellogg:'kellogg',therapy:'therapycloud',hire:'hiremymom',haven:'haven',monu:'monucore',resume:'resume'};
-const pageTitles={home:'Melissa Snow | Product Strategy, SaaS Growth & AI-Enabled Execution',kellogg:'Kellogg Case Study | Melissa Snow',therapy:'TherapyCloud Case Study | Melissa Snow',hire:'HireMyMom Case Study | Melissa Snow',haven:'Haven Pet Insurance Case Study | Melissa Snow',monu:'MonuCore Case Study | Melissa Snow',resume:'Resume | Melissa Snow'};
+const routeNames={home:'',kellogg:'kellogg',vizual:'indigo-vizual',therapy:'therapycloud',hire:'hiremymom',haven:'haven',resume:'resume'};
+const pageTitles={home:'Melissa Snow | Product Strategy, SaaS Growth & AI-Enabled Delivery',kellogg:'Kellogg Case Study | Melissa Snow',vizual:'Indigo Vizual Case Study | Melissa Snow',therapy:'TherapyCloud Case Study | Melissa Snow',hire:'HireMyMom Case Study | Melissa Snow',haven:'Haven Pet Insurance Case Study | Melissa Snow',resume:'Resume | Melissa Snow'};
 function openPortfolioPage(name,updateHistory=true){
  if(!Object.hasOwn(routeNames,name))name='home';
  portfolioRoot.querySelectorAll('[data-view]').forEach(page=>{page.hidden=page.dataset.view!==name;});
@@ -34,8 +34,6 @@ const portfolioAssets={
   "asset10": "./assets/images/therapycloud-product-details.jpg",
   "asset11": "./assets/images/therapycloud-sales-dashboard.jpg",
   "asset12": "./assets/images/therapycloud-connected-profile.jpg",
-  "monu-launch": "./assets/images/monucore-launch.jpg",
-  "monu-workflow": "./assets/images/monucore-workflow.jpg",
   "kellogg-dashboard": "./assets/images/kellogg-dashboard.jpg",
   "kellogg-monthly-training": "./assets/images/kellogg-monthly-training.jpg",
   "kellogg-safety-audio": "./assets/images/kellogg-safety-audio.jpg",
@@ -57,11 +55,6 @@ document.getElementById('hmm-dashboard-caption').textContent=source.querySelecto
 assetsRoot.querySelectorAll('[data-hmm]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
 }));
 assetsRoot.querySelector('.hmm-enlarge').addEventListener('click',event=>{const expanded=assetsRoot.querySelector('.hmm-stage').classList.toggle('is-expanded');event.currentTarget.setAttribute('aria-expanded',String(expanded));event.currentTarget.textContent=expanded?'Reduce dashboard':'Enlarge dashboard';});
-
-
-const monuRoot=document.getElementById('ms-review');
-monuRoot.querySelectorAll('[data-monu]').forEach(button=>button.addEventListener('click',()=>{const source=document.getElementById('monu-'+button.dataset.monu).content;const target=document.getElementById('monu-graphic');target.src=source.querySelector('img').src;target.alt=source.querySelector('img').alt;document.getElementById('monu-caption').textContent=source.querySelector('span').textContent;monuRoot.querySelectorAll('[data-monu]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));}));
-monuRoot.querySelector('.monu-enlarge').addEventListener('click',event=>{const expanded=monuRoot.querySelector('.monu-stage').classList.toggle('expanded');event.currentTarget.setAttribute('aria-expanded',String(expanded));event.currentTarget.textContent=expanded?'Reduce graphic':'Enlarge graphic';});
 
 
 const resumeDownload=document.querySelector('#ms-review .contact a[download]');

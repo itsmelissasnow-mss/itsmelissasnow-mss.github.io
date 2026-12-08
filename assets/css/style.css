@@ -26,8 +26,6 @@ html{scroll-behavior:smooth}body{margin:0;background:#fff}button,a{touch-action:
 #ms-review [data-view="hire"] .hmm-ai-heading{font-family:Montserrat,sans-serif;font-size:18px;font-weight:700;line-height:1.4;letter-spacing:0;margin:22px 0 12px}
 #ms-review [data-view="hire"] .hmm-ai-workflows p{font-size:16px;line-height:1.8}
 #ms-review [data-view="hire"] .hmm-takeaway{background:#fff0e3}
-#ms-review .monu-gallery{padding-top:0}#ms-review .monu-stage{background:#f5f7fa;padding:12px;display:flex;justify-content:center}#ms-review .monu-stage img{max-width:460px;width:100%;max-height:none;object-fit:contain;border:0}#ms-review .monu-stage.expanded img{max-width:100%}#ms-review .monu-enlarge{padding:10px 14px;border:1px solid #bfd5e2;border-radius:4px;background:#eaf4fa;color:#222;font-size:14px;font-weight:600}#ms-review .monu-note{font-size:13px;color:#555;line-height:1.7;margin-top:14px}
-#ms-review [data-view="monu"] .monu-takeaway{background:#fff0e3}
 #ms-review .resume-header{display:grid;grid-template-columns:1fr 155px;gap:30px;align-items:center;background:#eaf4fa}#ms-review .resume-header h1{font-size:clamp(30px,4.7vw,45px);line-height:1.15;letter-spacing:-1.4px;margin-bottom:18px}#ms-review .resume-portrait{width:150px;height:150px;object-fit:cover;object-position:center 24%;border-radius:50%;border:5px solid white;box-shadow:5px 5px 0 #f47f25}#ms-review .resume-page-actions{display:flex;gap:22px;flex-wrap:wrap;margin-top:20px}#ms-review .resume-page-actions a{font-size:14px;font-weight:600;border-bottom:2px solid #187cb1;padding-bottom:5px}#ms-review .resume-document{max-width:900px;margin:0 auto}#ms-review .resume-document h2{font-size:23px;color:#204c8d;margin-top:30px}#ms-review .resume-document h2:first-child{margin-top:0}#ms-review .resume-document h3{font-size:19px;color:#204c8d;margin-top:24px}#ms-review .resume-document p,#ms-review .resume-document li{font-size:16px;line-height:1.8}#ms-review .resume-document ul{list-style-type:disc;padding-left:24px;margin:0 0 20px}#ms-review .resume-document li{margin-bottom:10px}#ms-review .contact .resume-actions button{background:none;color:#222;border:0;border-bottom:2px solid #187cb1;padding:0 0 10px;font-size:14px;font-weight:600}@media(max-width:600px){#ms-review .resume-header{grid-template-columns:1fr;gap:25px}#ms-review .resume-portrait{grid-row:1;width:115px;height:115px}#ms-review .resume-header h1{font-size:32px}}
 
 #ms-review h1[tabindex="-1"]:focus{outline:none}
@@ -88,3 +86,25 @@ html{scroll-behavior:smooth}body{margin:0;background:#fff}button,a{touch-action:
 @media(max-width:650px){#ms-review .section{padding:40px 6%}#ms-review .results-4,#ms-review .bring-grid,#ms-review .ai-steps,#ms-review .ai-cards,#ms-review .who-grid,#ms-review .g-branches{grid-template-columns:1fr}#ms-review .growth-map{grid-template-columns:1fr;padding:20px}#ms-review .g-arrow{transform:rotate(90deg);justify-self:center;line-height:1}#ms-review .clients{gap:8px 18px;font-size:13px}#ms-review .clients-label{width:100%}}
 
 #ms-review figure.tall-shot img{max-height:420px;object-fit:cover;object-position:top}#ms-review figure.tall-shot.expanded img{max-height:none;object-fit:contain}
+
+/* ---- Version 3 ---- */
+#ms-review .core-skills{margin-top:38px;padding-top:26px;border-top:1px solid #e3e8ec}
+#ms-review .core-skills .eyebrow{margin-bottom:14px}
+#ms-review .certs{margin-top:22px;padding-top:18px;border-top:1px solid #c6dae6}
+#ms-review .certs .eyebrow{margin-bottom:10px}
+#ms-review .certs p:not(.eyebrow){font-size:15px;margin:0 0 6px}
+#ms-review .vizual-steps{grid-template-columns:repeat(5,1fr);margin:0 0 36px}
+#ms-review .vizual-steps li{background:#eaf4fa}
+#ms-review .resume-contact{font-size:15px;font-weight:600;margin:6px 0 0}
+#ms-review .resume-doc-link{font-weight:600;border-bottom:2px solid var(--orange)}
+@media(max-width:900px){#ms-review .vizual-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){#ms-review .vizual-steps{grid-template-columns:1fr}}
+#ms-review .resume-roles{margin:-4px 0 16px}
+#ms-review .vizual-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:5%;align-items:start}
+#ms-review .vizual-top>*{grid-column:1}
+#ms-review .vizual-top .vizual-hero{grid-column:2;grid-row:1 / span 6;align-self:center;margin:0}
+#ms-review .vizual-hero img{max-height:none;border:0;background:none;width:100%;height:auto}
+#ms-review .vizual-hero figcaption{font-size:13px}
+@media(max-width:900px){#ms-review .vizual-top{grid-template-columns:1fr}#ms-review .vizual-top .vizual-hero{grid-column:1;grid-row:auto;margin-top:24px}}
+#ms-review .vizual-top>.back{justify-self:start;text-align:left}
+#ms-review .vizual-steps-fig{margin:6px 0 20px}#ms-review .vizual-steps-fig img{max-height:none;width:100%;height:auto;border:0;background:#f6f8fa;border-radius:6px}

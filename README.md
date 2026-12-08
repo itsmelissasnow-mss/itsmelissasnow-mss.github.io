@@ -28,10 +28,11 @@ No npm installation, build step, backend, database, ChatGPT login, or Lovable su
 
 Append these fragments to your published website URL:
 
+• `#kellogg`
+• `#indigo-vizual`
 • `#therapycloud`
 • `#hiremymom`
 • `#haven`
-• `#monucore`
 • `#resume`
 
 The browser Back and Forward buttons work with these views. Relative asset paths also support a project repository such as `/portfolio/`.
@@ -45,7 +46,7 @@ The browser Back and Forward buttons work with these views. Relative asset paths
 
 ## Included content status
 
-The package includes the current portfolio preview, TherapyCloud onboarding and product galleries, HireMyMom dashboard gallery, MonuCore launch graphics, the resume-page portrait, and the resume PDF. The small portrait previously discussed for the shared contact section has not been added. The Haven story currently has no gallery.
+The package includes the current portfolio preview, TherapyCloud onboarding and product galleries, HireMyMom dashboard gallery, the resume-page portrait, and the resume PDF. The small portrait previously discussed for the shared contact section has not been added. The Haven story currently has no gallery.
 
 Dashboard values are presented as platform snapshots rather than results attributed to the engagement. The displayed crops hide the lower name and email tables, but the original image files are included. Review client permission and image contents before publishing the repository publicly.
 
